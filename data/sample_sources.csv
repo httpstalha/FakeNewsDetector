@@ -1,0 +1,11 @@
+name,type,tier,domain
+State Bank of Pakistan,institution,high,sbp.org.pk
+Pakistan Meteorological Department,institution,high,pmd.gov.pk
+Election Commission of Pakistan,institution,high,ecp.gov.pk
+Ministry of Health,government,high,nhsrc.gov.pk
+NADRA,institution,high,nadra.gov.pk
+World Health Organization,international,high,who.int
+Established national newspaper (sample),news,medium,example-news.pk
+Regional news channel (sample),news,medium,example-channel.pk
+Unknown blog (sample),blog,low,unknown-blog.example
+Anonymous social page (sample),social,low,anonymous-page.example
